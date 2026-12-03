@@ -1,12 +1,7 @@
-# ☁️ Google Cloud Daily Briefing — December 02, 2026
+# ☁️ Google Cloud Daily Briefing — December 03, 2026
 
 ## ⚡ Executive Summary
-Found 1 updates across Google Cloud in the past 24 hours.
+No new official Google Cloud release updates or announcements were published in the last 24 hours.
 
-## 🛠️ Release Notes
-### Virtual Private Cloud
-- **[Feature]**: General Availability : Service producers can reserve static internal IPv4 or
-IPv6 addresses from a network attachment's
-subnet for Private Service Connect interfaces. Reserved addresses persist when
-producers delete or replace a VM or interface, keeping the IP address available
-for reuse. [Doc](https://docs.cloud.google.com/vpc/docs/about-private-service-connect-interfaces#static-ip-addresses)
+- **Status**: All systems steady.
+- **Monitoring Window**: 2026-12-02 09:34 UTC to 2026-12-03 09:34 UTC.
