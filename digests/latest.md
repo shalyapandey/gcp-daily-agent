@@ -1,214 +1,404 @@
-# ☁️ Google Cloud Daily Briefing — December 15, 2026
+# ☁️ Google Cloud Daily Briefing — December 16, 2026
 
 ## ⚡ Executive Summary
-Found 51 updates across Google Cloud in the past 24 hours.
+Found 184 updates across Google Cloud in the past 24 hours.
 
 ## 🛠️ Release Notes
-### API Gateway
-- **[Feature]**: Post-quantum key exchange for connections to backends API Gateway is rolling out hybrid post-quantum key exchange
-( X25519MLKEM768 ) on TLS 1.3 connections from gateways to backend
-services. It protects backend traffic against "store now, decrypt later"
-attacks, in which an attacker records encrypted traffic now and decrypts it
-later with a quantum computer. New gateways offer post-quantum key exchange first, followed by existing
-gateways in phases. Backends that don't support post-quantum key exchange
-continue to use a classical key exchange. No configuration is required. If a backend, or a device in front of it, can't handle the larger TLS
-handshake, see API request to a backend fails with a TLS error . [Doc](https://docs.cloud.google.com/api-gateway/docs/troubleshoot#backend-tls)
-- **[Feature]**: TLS version and key exchange group in request logs API Gateway request logs include the TLS version and the key exchange group of
-the connection to your backend, in the jsonPayload.backendRequest.tlsVersion and jsonPayload.backendRequest.tlsGroup fields. You can use these
-fields to see which TLS version and key exchange group your backend negotiates. For more information, see Request logs . [Doc](https://docs.cloud.google.com/api-gateway/docs/platform-logging#backend-tls-fields)
-
-### Access Context Manager
-- **[Feature]**: Extended session length for Workforce Identity Federation is generally available (GA) for supported Google Cloud applications. You can configure sessions that
-last up to 90 days by using application scopes. For more information, see Supported applications . [Doc](https://cloud.google.com/products#product-launch-stages) [Doc](https://docs.cloud.google.com/access-context-manager/docs/extended-session-length-for-workforce-identity-federation#supported-applications)
-
-### AlloyDB for PostgreSQL
-- **[Feature]**: Incremental refresh for Hierarchical Navigable Small World (HNSW) vector indexes
-in the AlloyDB for PostgreSQL columnar engine is generally available
-( GA ) for PostgreSQL
-17 and later. During automatic and manual refreshes, the columnar engine updates
-cached HNSW indexes incrementally in memory instead of performing a full
-rebuild. By updating the index incrementally, the columnar engine avoids
-temporarily using twice the index size in memory. For more information about accelerating HNSW vector search and refreshing column
-store data, see Accelerate vector search with the columnar engine and Maintain freshness of in-memory column store data . [Doc](https://cloud.google.com/products#product-launch-stages) [Doc](https://docs.cloud.google.com/alloydb/docs/ai/accelerate-with-ce) [Doc](https://docs.cloud.google.com/alloydb/docs/columnar-engine/maintain-content-freshness)
-
-### Apigee hybrid
-- **[v1.14.12]**: On December 14, 2026, we released an updated version of the Apigee hybrid
-software, v1.14.12. For information about upgrading, see Upgrading Apigee hybrid to v1.14.12 . For information about new installations, see The big picture . [Doc](https://docs.cloud.google.com/apigee/docs/hybrid/v1.14/upgrade) [Doc](https://docs.cloud.google.com/apigee/docs/hybrid/v1.14/big-picture)
-- **[Security]**: CVE-2026-145366 CVE-2026-145367 CVE-2026-145368 CVE-2026-145369 CVE-2026-145370 CVE-2026-145371 CVE-2026-145372 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-5435 CVE-2026-6238 CVE-2026-6368 CVE-2026-6791 CVE-2026-77117 CVE-2026-80489 CVE-2026-8674 CVE-2026-86805 CVE-2026-89092 CVE-2026-95818 CVE-2026-97033 CVE-2026-97034 CVE-2026-97035 CVE-2026-97036 CVE-2026-97037 CVE-2026-97038 CVE-2026-97039 CVE-2026-97040 CVE-2026-97041 CVE-2026-97042 CVE-2026-97043 CVE-2026-97054 CVE-2026-97399 CVE-2026-145366 CVE-2026-145367 CVE-2026-145368 CVE-2026-145369 CVE-2026-145370 CVE-2026-145371 CVE-2026-145372 CVE-2026-18374 CVE-2026-19499 CVE-2026-19542 CVE-2026-5435 CVE-2026-6238 CVE-2026-6368 CVE-2026-6791 CVE-2026-77117 CVE-2026-80489 CVE-2026-8674 CVE-2026-86805 CVE-2026-89092 CVE-2026-95818 CVE-2026-97033 CVE-2026-97034 CVE-2026-97035 CVE-2026-97036 CVE-2026-97037 CVE-2026-97038 CVE-2026-97039 CVE-2026-97040 CVE-2026-97041 CVE-2026-97042 CVE-2026-97043 CVE-2026-97054 CVE-2026-97399 CVE-2026-97033 CVE-2026-97034 CVE-2026-97035 CVE-2026-97036 CVE-2026-97037 CVE-2026-97038 CVE-2026-97039 CVE-2026-97040 CVE-2026-97041 CVE-2026-97042 CVE-2026-97043 CVE-2026-97054 CVE-2026-116591 CVE-2026-128085 CVE-2026-84445 CVE-2026-97033 CVE-2026-97034 CVE-2026-97035 CVE-2026-97036 CVE-2026-97037 CVE-2026-97038 CVE-2026-97039 CVE-2026-97040 CVE-2026-97041 CVE-2026-97042 CVE-2026-97043 CVE-2026-97054 CVE-2026-141524 CVE-2026-141525 CVE-2026-141526 CVE-2026-141527 CVE-2026-141528 CVE-2026-141529 CVE-2026-141530 CVE-2026-141531 CVE-2026-141532 CVE-2026-141535 CVE-2026-141536 CVE-2026-141537 CVE-2026-141538 CVE-2026-141539 [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-145366) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-145367) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-145368) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-145369) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-145370) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-145371) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-145372) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-18374) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-19499) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-19542) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-5435) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-6238) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-6368) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-6791) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-77117) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-80489) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-8674) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-86805) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-89092) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-95818) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97033) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97034) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97035) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97036) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97037) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97038) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97039) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97040) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97041) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97042) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97043) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97054) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-97399) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-116591) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-128085) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-84445) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141524) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141525) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141526) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141527) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141528) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141529) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141530) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141531) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141532) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141535) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141536) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141537) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141538) [Doc](https://nvd.nist.gov/vuln/detail/CVE-2026-141539)
-
-### Assured Workloads
-- **[Feature]**: The Data Boundary for ITAR supports the following products: Agent Gateway Agent Identity Agent Registry API keys Cloud Identity Dataform Flow Analyzer Gemini Enterprise Google Security Operations SIEM Google Security Operations SOAR Secure Web Proxy Service Usage Workload Identity Federation [Doc](https://docs.cloud.google.com/assured-workloads/docs/data-boundaries/itar)
-- **[Feature]**: The US Data Boundary for Healthcare and Life Sciences and US Data Boundary for Healthcare and Life Sciences with Support support the following products: Artifact Analysis Cloud Trace Data Studio Pro Database Migration Service Datastream Gemini Enterprise Google Kubernetes Engine (GKE) Connect Memorystore for Redis Cluster Memorystore for Valkey Resource Manager [Doc](https://docs.cloud.google.com/assured-workloads/docs/data-boundaries/us-data-boundary-healthcare-life-sciences) [Doc](https://docs.cloud.google.com/assured-workloads/docs/data-boundaries/us-data-boundary-healthcare-life-sciences-support)
-- **[Feature]**: The Data Boundary for NATO supports the following products: Access Approval Access Transparency Apigee Assured Workloads Audit Manager Backup for Google Kubernetes Engine (GKE) BigQuery Data Transfer Service Cloud Deploy Cloud OS Login API Cloud Scheduler Cloud Trace Compliance Manager Essential Contacts Firestore Flow Analyzer Gemini Enterprise Google Kubernetes Engine (GKE) Image streaming Infrastructure Manager Integration Connectors Looker (Google Cloud core) Memorystore for Valkey NotebookLM Enterprise Organization Policy Service Privileged Access Manager Secure Source Manager VM Manager [Doc](https://docs.cloud.google.com/assured-workloads/docs/data-boundaries/nato)
+### Apigee API hub
+- **[Feature]**: Semantic cache and Model Armor metrics on the AI performance dashboard Added semantic cache and Model Armor metrics to the AI performance dashboard in Insights: Cache hit rate and Semantic cache effectiveness report how often the semantic cache serves a request instead of the model. Blocked by Model Armor , Prompt screening , Response screening , and Filters matched report the prompts and model responses that Model Armor allows or blocks, and the Model Armor filters that match. Requests served from the semantic cache don't call the model, so the token, model latency, and model error rate metrics on the dashboard don't include them. For more information, see Insights dashboards . [Doc](https://docs.cloud.google.com/apigee/docs/apihub/insights-dashboard#ai-performance)
+- **[Change]**: API insights renamed to Insights, with a consolidated API performance dashboard Renamed API insights in API hub to Insights and reorganized its dashboards: Removed the API error analysis and Latency analysis dashboards. Use the Reliability and Performance sections of the API performance dashboard instead. Links to the removed dashboards open the API performance dashboard. Removed the Average response time (ms) per API chart. Modified the API performance dashboard to exclude Model Context Protocol (MCP) traffic, which the Tool performance dashboard reports. If your APIs receive MCP traffic, the totals on the API performance dashboard are lower than before this change. Removed the MCP tool name filter and the MCP option of the API style filter from the API performance dashboard. To filter MCP traffic, use the Tool performance or Target performance dashboard. Modified the order of the dashboard tabs to AI performance , Tool performance , API performance , Target performance , and Gateway performance . The page opens on the AI performance tab. Modified the Google Cloud console path of the page to /apigee/api-hub/insights . Links to the previous path, /apigee/api-hub/api-insights , redirect to the page. For more information, see Insights dashboards . [Doc](https://docs.cloud.google.com/apigee/docs/apihub/insights-dashboard)
 
 ### BigQuery
-- **[Feature]**: The BigQuery Pipelines & Connections page is generally available
-( GA ).
-This unified page permanently replaces the separate Data transfers , Scheduling , and Scheduled queries pages in the navigation menu to
-provide a centralized location for managing and monitoring your data
-integration assets. [Doc](https://docs.cloud.google.com/bigquery/docs/pipeline-connection-page) [Doc](https://cloud.google.com/products#product-launch-stages)
-- **[Feature]**: You can now create pipeline property graphs to model relational tables and views as graph nodes and edges.
-This feature is in Preview . [Doc](https://docs.cloud.google.com/bigquery/docs/pipeline-property-graphs) [Doc](https://cloud.google.com/products#product-launch-stages)
-- **[Feature]**: Custom constraints for BigQuery
-routines, models, row access policies, and data policies are generally available .
-Data policy custom constraints are supported only in the v1 API. [Doc](https://docs.cloud.google.com/bigquery/docs/custom-constraints) [Doc](https://cloud.google.com/products#product-launch-stages)
+- **[Change]**: In BigQuery Studio ,
+the Classic Explorer tab has been restored in place of the Data tab in
+the left pane, and the Add data button has been moved back to the Explorer tab. [Doc](https://docs.cloud.google.com/bigquery/docs/bigquery-web-ui#studio-overview)
+- **[Feature]**: You can upgrade the edition of your BigQuery commitments and reservations in place without having to delete and recreate them. This feature is in Preview . [Doc](https://docs.cloud.google.com/bigquery/docs/reservations-tasks#upgrade_the_edition) [Doc](https://cloud.google.com/products#product-launch-stages)
 
-### Bigtable
-- **[Feature]**: You can view query plan graphs and runtime statistics for your GoogleSQL for
-Bigtable queries in the Bigtable Studio query editor. Query plans help you
-analyze how Bigtable processes your SQL queries and identify potential
-performance issues. For more information, see View SQL query plans . [Doc](https://docs.cloud.google.com/bigtable/docs/manage-data-using-console#query-plans)
+### Carbon Footprint
+- **[Change]**: Data accuracy updates: temporary removal of Web Risk and Chrome Enterprise Premium from covered services To address potential carbon misattribution, Google temporarily removed Web Risk and Chrome Enterprise Premium from the Carbon Footprint covered services while refining internal data mapping. The historical impact of these removals is as follows: Web Risk : excluded retroactively starting from January 2026 data. Chrome Enterprise Premium : excluded retroactively starting from May 2026 data. These changes are automatically reflected in the Google Cloud console starting with the release of November 2026 data (available December 15, 2026). Data prior to the respective retroactive start dates isn't affected. Action required for BigQuery export users If you use the BigQuery export and want to update your historical 2026 export data to reflect these removals, you must manually trigger a data backfill. Due to a half-month data release lag, the UTC transfer schedule (00:00 UTC on the 15th), and exclusive backfill end times, you must schedule the backfills using the following date ranges: For Web Risk (January to October 2026 data), schedule a backfill from February 14, 2026, to November 16, 2026. For Chrome Enterprise Premium (May to October 2026 data), schedule a backfill from June 14, 2026, to November 16, 2026. For detailed instructions, see Manually trigger a transfer or backfill . [Doc](https://docs.cloud.google.com/carbon-footprint/docs/covered-services) [Doc](https://docs.cloud.google.com/bigquery/docs/working-with-transfers#manually_trigger_a_transfer_or_backfill)
 
-### Cloud NAT
-- **[Feature]**: Preview : Cloud NAT gateways for Private NAT support destination-based NAT rules for IPv4 addresses. [Doc](https://docs.cloud.google.com/nat/docs/nat-rules-overview#private-nat-rules)
+### 596.0.0 (2026-12-15)
+- **[Breaking Changes]**: (Google Cloud CLI) Deprecated Python 3.10. The minimum supported Python version is Python 3.11. (Google Cloud CLI) Google Cloud CLI will drop support for 32-bit platforms by the end of
+January 2027. Migrate to a 64-bit platform to continue receiving updates. (Google Cloud CLI) Google Cloud CLI will exclusively use its managed Python interpreter
+starting February 2027, regardless of CLOUDSDK_PYTHON , CLOUDSDK_BQ_PYTHON , and CLOUDSDK_GSUTIL_PYTHON . Unset these variables to
+test with the default managed interpreter now. (BigQuery) Removed the deprecated --s3_service_directory_service flag from bq mk --connection and bq update --connection while keeping the
+recommended --service_directory_service flag. (BigQuery) Changed --udf_resource and --view_udf_resource to read a local file only
+when the whole flag value is a file path, requiring the flag to be repeated
+for multiple local files while still accepting comma-separated Cloud Storage
+( gs:// ) URIs. (Cloud Data Catalog) Removed gcloud data-catalog entries star and gcloud data-catalog entries unstar commands. (Cloud Data Catalog) Removed gcloud data-catalog entry-groups command group. Use gcloud dataplex entry-groups instead. (Cloud Data Catalog) Removed gcloud data-catalog tag-templates command group. Use gcloud dataplex aspect-types instead. (Cloud Data Catalog) Removed gcloud data-catalog tags command group. Use gcloud dataplex entries instead. (Cloud Data Catalog) Removed gcloud data-catalog entries create , gcloud data-catalog entries update , and gcloud data-catalog entries delete commands. Use gcloud dataplex entries instead. (Cloud Data Catalog) Removed gcloud data-catalog entries command group, including gcloud data-catalog entries describe , gcloud data-catalog entries list ,
+and gcloud data-catalog entries lookup . Use gcloud dataplex entries instead. (Cloud Data Catalog) Removed gcloud data-catalog search command. Use gcloud dataplex entries search instead. (Cluster Director) Updated gcloud cluster-director clusters import and gcloud beta cluster-director clusters import to validate fields inside computeResources , networkResources , storageResources , and other map
+entries. Import now rejects fields there that create and update don't
+support, such as terminalStorageClass , and gcloud cluster-director clusters export and gcloud beta cluster-director clusters export now omit them. To import or
+export these fields, use gcloud alpha cluster-director clusters import and gcloud alpha cluster-director clusters export . (Cluster Director) Updated gcloud beta cluster-director clusters export and gcloud cluster-director clusters export to omit output-only fields inside
+map fields, such as networkResources and storageResources . Updated gcloud beta cluster-director clusters import and gcloud cluster-director clusters import to reject these fields. To import
+a file exported with an earlier version of the gcloud CLI, export the
+cluster again with this version first.
+- **[AI Platform]**: Added --ignore-conflicts flag to gcloud ai semantic-governance-policies create and gcloud ai semantic-governance-policies update to save a policy without
+checking it for conflicts with other policies on its agent. Updated gcloud ai semantic-governance-policies create and gcloud ai semantic-governance-policies update to list the conflicting
+policies when the conflict check blocks a save.
+- **[Agent Identity]**: Promoted gcloud agent-identity auth-providers resolve-authorization to GA.
+- **[Assured Workloads]**: Added --kaj-enrollment-type flag to gcloud assured workloads create and gcloud assured workloads update to configure Key Access Transparency (KAT)
+enrollment for Assured Workloads V2.
+- **[Audit Manager]**: Added Regional Endpoints (REP) support for gcloud audit-manager commands.
+- **[BigLake]**: Added --update-from-file flag to gcloud beta biglake iceberg views update to support committing view
+updates from a JSON or YAML file. Added --update-representations and --remove-representations flags to gcloud beta biglake iceberg views update to support adding, updating, and
+removing SQL view representations.
+- **[BigQuery]**: Updated bqms packaged component to use 0.2.46 of the BigQuery Migration
+Service CLI. Fixed bq update --connection to populate updateMask when updating crossCloudCacheOptions in --properties for AWS and Azure connections. Added validation of resource IDs and outgoing request URLs, rejecting . or .. path segments, control characters, and reserved URL delimiters (such as / , ? , # , % , backslashes, and : outside project IDs). Added --edition , --reservations , and --capacity_commitments flags to bq update for upgrading the edition of reservations and capacity
+commitments in place. Fixed an issue with reading cached config when --nouse_gcloud_config flag
+is used. Added a warning when bq defaults to the googleapis.com universe domain
+because the universe domain cannot be determined. This occurs when the gcloud CLI configuration cannot be loaded or --nouse_gcloud_config is
+set, and neither --universe_domain nor --api is set. This will be an
+error in a future release. To resolve the warning, set --universe_domain (for example, --universe_domain=googleapis.com ) on the command line or in
+the .bigqueryrc file. Fixed example CEL expressions in bq mk --reservation_assignment and bq update --reservation_assignment help text to reference job.labels instead of job.label . Added validation of --location flag so the flag values may only contain
+letters, digits and hyphens. Improved handling for authentication flags when using the gcloud CLI
+delegation. Updated the bundled requests (2.27.1 to 2.34.2), urllib3 (1.26.9 to
+2.8.0) and httplib2 (0.18.1 to 0.32.0) libraries. This removes the RequestsDependencyWarning printed on every command, and httplib2 now
+uses the bundled certifi CA bundle by default, the same as requests and
+the Google Cloud CLI. Added validation of the project and dataset IDs passed to bq truncate , and
+changed it to read table metadata from the project named in the identifier
+instead of the default project. Fixed bq ls printing no output when --format=csv is set. Added --secret_manager_managed_params flag to bq mk --transfer_config and bq update --transfer_config to specify parameters stored in Secret
+Manager. Redacted credentials and all transfer configuration parameter values from
+the output of --httplib2_debuglevel and --apilog . Added cleanup of the temporary files that hold the mTLS client certificate
+and key when bq exits or is terminated. Redacted the values of credential flags from the output of --debug_mode . Removed the Authorization header for requests that follow an HTTP redirect
+when --nouse_google_auth is used, the same as with the default --use_google_auth . Added a check of the resumable upload URL that the server returns when bq load uploads a local file. The upload now fails before any file data is
+sent if that URL is not on the origin of the upload request and is not an
+HTTPS URL in the universe domain. Removed the flag value from the error that bq mk --connection and bq update --connection print when --properties , --connection_credential or --connector_configuration is not valid JSON. Added support for reading the JSON of --connection_credential , --connector_configuration and --params from a file in bq mk and bq update . When the value of one of these flags is the name of a file, the
+JSON is read from that file, which keeps credentials off the command line. Changed the version_info prompt of bq mk --transfer_config , bq update --transfer_config --update_credentials and scheduled bq query to hide the value that is entered on a terminal. Changed the files that --apilog creates so that only their owner can read
+and write them.
+- **[Cloud Backup DR]**: Added backup-labels property to --backup-rule , --add-backup-rule , and --backup-rules-from-file in gcloud backup-dr backup-plans create and gcloud backup-dr backup-plans update .
+- **[Cloud Bigtable]**: Added support for --deletion-protection , --enable-automated-backup , --automated-backup-retention-period , and --automated-backup-locations flags to gcloud bigtable instances tables restore to allow customizing
+properties on the restored table. Rebuilt cbt (1.25.13).
+- **[Cloud Bigtable Emulator]**: Rebuilt Cloud Bigtable Emulator ( cbtemulator ) with updated dependencies
+and updated Mutation.MergeToCell.input validation to require bytes_value .
+- **[Cloud Build]**: Added --worker-ranked-machine-series flag to gcloud builds worker-pools create and gcloud builds worker-pools update to prioritize machine series when provisioning workers. Added --clear-worker-ranked-machine-series flag to gcloud builds worker-pools update to clear the configured ranked machine
+series list. Added support for non-default universes to gcloud builds .
+- **[Cloud Dataflow]**: Promoted --cloud-build-worker-pool flag of gcloud dataflow flex-template
+build to GA.
+- **[Cloud Filestore]**: Added gcloud beta filestore volume-pools and gcloud beta filestore volume-pools volumes command groups, which are used
+to create and manage Filestore volume pools and volumes.
+- **[Cloud Run]**: Fixed an issue where console links printed by gcloud run jobs and gcloud run worker-pools commands ignored the configured core/universe_domain property.
+- **[Cloud Spanner Emulator]**: Updated Cloud Spanner emulator to v1.5.61. For more information, see https://github.com/GoogleCloudPlatform/cloud-spanner-emulator . [Doc](https://github.com/GoogleCloudPlatform/cloud-spanner-emulator)
+- **[Cloud Storage]**: Fixed gcloud storage cp and gcloud storage mv with --preserve-symlinks so downloads traversing symlinks inside the destination directory are
+skipped and leaf destination symlinks are replaced rather than followed. Fixed gcloud storage rsync handling of existing object and file names that
+contain line breaks or # . Fixed local destination path normalization and directory containment checks
+in gcloud storage rsync , gcloud storage cp , and gcloud storage mv when
+downloading cloud objects. Fixed writing through pre-existing destination symlinks instead of rejecting
+them. Fixed an issue where resuming an interrupted gcloud storage upload with a
+different --storage-class reused the previous upload session or completed
+temporary components instead of starting a new upload with the requested
+storage class. Fixed gcloud storage rsync failing with Invalid argument on Windows
+when storage/convert_incompatible_windows_path_characters is disabled. Updated gsutil component to 5.39.
+- **[Cluster Director]**: Added a warning to gcloud cluster-director clusters create and gcloud cluster-director clusters update when cluster nodes would use a
+service account with over-privileged project roles, such as the Compute
+Engine default service account with roles/editor . Added a warning to gcloud beta cluster-director clusters create and gcloud beta cluster-director clusters update when cluster nodes would use
+a service account with over-privileged project roles, such as the Compute
+Engine default service account with roles/editor .
+- **[Compute Engine]**: Fixed an issue where gcloud compute disks snapshot ignored --guest-flush for regional disks in beta and GA. Fixed an issue where gcloud compute target-https-proxies create and gcloud compute target-https-proxies update with --certificate-manager-certificates ignored core/universe_domain when api_endpoint_overrides/certificatemanager was unset. Promoted --connection-preference flag of gcloud compute network-attachments update to beta and GA to support
+changing the connection preference of a network attachment from ACCEPT_AUTOMATIC to ACCEPT_MANUAL .
+- **[Device Run]**: Promoted gcloud device-run sessions submit xctest to beta. Increased the maximum --xctest-timeout for gcloud device-run sessions
+submit xctest from 1h to 3h . Added --performance-metrics and --performance-metrics-target-package flags to gcloud beta device-run sessions submit instrumentation to collect
+application performance metrics during test execution.
+- **[Kubernetes Engine]**: Added --target-node-version flag to gcloud beta container clusters create and gcloud beta container clusters create-auto , and --target-node-version and --clear-target-node-version flags to gcloud beta container clusters update , to set or clear the declarative
+target node version of a cluster.
+- **[Model Armor]**: Added --data-residency-compliant and --no-data-residency-compliant flags
+to gcloud model-armor floorsettings update to configure data residency
+compliance on Model Armor floor settings.
+- **[Network Management]**: Added --destination-cloud-run-revision flag to gcloud network-management connectivity-tests create and update , and --clear-destination-cloud-run-revision flag to update , to support
+Cloud Run worker pool revisions as destination endpoints.
+- **[Orchestration Pipelines]**: Added --params flag to gcloud beta orchestration-pipelines trigger command to pass dynamic parameters to the pipeline for the triggered run. Added runner and Cloud Composer Airflow version compatibility checks to gcloud beta orchestration-pipelines validate and gcloud beta orchestration-pipelines deploy .
+- **[Transfer]**: Updated gcloud transfer agents install so that an agent installed with --mount-directories limits transfer jobs to the mounted paths. The command
+now mounts the directories, the logs directory (default /tmp ), and the
+credentials file (read-only) below /transfer_root in the agent container,
+and always passes --enable-mount-directory to the agent. The mounted logs
+directory remains read-write and the credentials file remains readable to
+transfer jobs. Paths in transfer jobs do not change. To apply this change to
+an existing agent, install the agent again. Updated gcloud transfer agents install to report an error when --mount-directories is specified and a path to mount is empty, contains a
+colon ( : ), resolves to the root of the filesystem, or cannot have its
+symbolic links resolved, or when a symbolic link affects mounting the
+credentials file read-only inside a writable mount. Relative paths in --mount-directories are now resolved against the current working
+directory. Fixed an issue in gcloud transfer agents install where agent logs were not
+written to the directory specified by --logs-directory when --mount-directories was also specified. Subscribe to these release notes at https://groups.google.com/forum/#!forum/google-cloud-sdk-announce . [Doc](https://groups.google.com/forum/#!forum/google-cloud-sdk-announce)
 
-### Cloud Service Mesh
-- **[Announcement]**: 1.32.1-asm.0 is now available for in-cluster Cloud Service Mesh. For details on upgrading Cloud Service Mesh, see Upgrade Cloud Service Mesh . Cloud Service
-Mesh 1.32.1-asm.0 uses Envoy v1.40.3-dev. [Doc](https://docs.cloud.google.com/service-mesh/docs/upgrade/upgrade)
-- **[Fixed]**: Patch 1.32.1-asm.0 contains fixes for the following platform CVEs:
-- **[Announcement]**: 1.31.3-asm.35 is now available for in-cluster Cloud Service Mesh. For details on upgrading Cloud Service Mesh, see Upgrade Cloud Service Mesh . Cloud Service
-Mesh 1.31.3-asm.35 uses Envoy v1.39.7-dev. [Doc](https://docs.cloud.google.com/service-mesh/v1.31/docs/upgrade/upgrade)
-- **[Fixed]**: Patch 1.31.3-asm.35 contains fixes for the following platform CVEs:
-- **[Announcement]**: 1.30.7-asm.35 is now available for in-cluster Cloud Service Mesh. For details on upgrading Cloud Service Mesh, see Upgrade Cloud Service Mesh . Cloud Service
-Mesh 1.30.7-asm.35 uses Envoy v1.38.10-dev. [Doc](https://docs.cloud.google.com/service-mesh/v1.30/docs/upgrade/upgrade)
-- **[Fixed]**: Patch 1.30.7-asm.35 contains fixes for the following platform CVEs:
-- **[Announcement]**: 1.29.10-asm.31 is now available for in-cluster Cloud Service Mesh. For details on upgrading Cloud Service Mesh, see Upgrade Cloud Service Mesh . Cloud Service
-Mesh 1.29.10-asm.31 uses Envoy v1.37.12-dev. [Doc](https://docs.cloud.google.com/service-mesh/v1.29/docs/upgrade/upgrade)
-- **[Fixed]**: Patch 1.29.10-asm.31 contains fixes for the following platform CVEs:
+### Cloud SQL for SQL Server
+- **[Feature]**: Cloud SQL for SQL Server now supports Microsoft Distributed Transaction Coordinator (MSDTC) ( GA ). MSDTC coordinates transactions that span more than one SQL Server instance or resource manager . With MSDTC, a transaction performs either a commit or a rollback statement on every participant. When you enable MSDTC on your Cloud SQL instances, you can run the following
+types of distributed transactions: Linked server transactions . A transaction that starts on one
+Cloud SQL instance and changes data on another Cloud SQL instance through a linked server , for example using a BEGIN DISTRIBUTED TRANSACTION T-SQL statement. Client-coordinated transactions . A Windows application that uses either
+of the following to enlist connections to more than one Cloud SQL instance
+in one transaction. MSDTC on the client computer coordinates the transaction: The .NET Framework System.Transactions namespace, for example, TransactionScope Open Database Connectivity (ODBC) Java XA transactions . A Java application uses the Microsoft JDBC Driver for SQL Server and the XA protocol to run a transaction across more than one resource manager. The .NET Framework System.Transactions namespace, for example, TransactionScope Open Database Connectivity (ODBC) For more information about how MSDTC works in Cloud SQL, see About MSDTC . [Doc](https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ms684146(v=vs.85)) [Doc](https://cloud.google.com/products#product-launch-stages) [Doc](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/transactions-transact-sql?view=sql-server-ver17) [Doc](https://learn.microsoft.com/en-us/dotnet/framework/data/transactions/implementing-a-resource-manager) [Doc](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/commit-transaction-transact-sql?view=sql-server-ver17) [Doc](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/rollback-transaction-transact-sql?view=sql-server-ver17) [Doc](https://docs.cloud.google.com/sql/docs/sqlserver/linked-servers) [Doc](https://learn.microsoft.com/en-us/sql/t-sql/language-elements/begin-distributed-transaction-transact-sql?view=sql-server-ver17) [Doc](https://learn.microsoft.com/en-us/sql/relational-databases/clr-integration-data-access-transactions/using-system-transactions?view=sql-server-ver17&tabs=csharp) [Doc](https://en.wikipedia.org/wiki/Open_Database_Connectivity) [Doc](https://learn.microsoft.com/en-us/sql/connect/jdbc/microsoft-jdbc-driver-for-sql-server?view=sql-server-ver17) [Doc](https://learn.microsoft.com/en-us/sql/connect/jdbc/understanding-xa-transactions?view=sql-server-ver17) [Doc](https://docs.cloud.google.com/sql/docs/sqlserver/about-msdtc)
 
-### Config Connector
-- **[Announcement]**: Config Connector version 1.163.0 is now available.
-- **[Feature]**: New Alpha Resources (Direct Reconciler): AIPlatformNasJob : Gemini platform Neural Architecture Search jobs for running Neural Architecture Search (NAS) jobs. APIHubDependency : Apigee API hub dependencies for describing dependencies between API operations, or between an API operation and an external API. APIHubDeployment : Apigee API hub deployments for recording details of the deployments where APIs are hosted. AgentIdentityAuthProvider : Agent Identity auth providers for configuring OAuth and API key authentication for agents. BigLakeHiveCatalog : Lakehouse Hive catalogs for containing Apache Spark and Apache Hive databases and tables. BigLakeHiveDatabase : Lakehouse Hive databases for storing Hive database information such as the description, location, and properties. BigLakeHiveTable : Lakehouse Hive tables for storing Hive table information such as the schema, data location, and storage format. BigLakeIcebergCatalog : Lakehouse Iceberg catalogs for managing Apache Iceberg REST catalogs. BigLakeIcebergNamespace : Lakehouse Iceberg namespaces for organizing tables and views in Iceberg catalogs. CCInsightsConversation : Customer Experience Insights conversations for storing customer conversations for analysis. CCInsightsQaQuestion : Customer Experience Insights QA questions for defining the individual questions that are scored during quality analysis. CCInsightsView : Customer Experience Insights views for saving filters that reduce conversation results to a specific subset. CESTool : CX Agent Studio tools for defining the actions that agents can take to achieve their goals. CESToolset : CX Agent Studio toolsets for grouping dynamically managed tools that agents can use. CesAgent : CX Agent Studio agents for providing instructions to the large language model for executing specific tasks. CloudBuildBuild : Cloud Build builds for running builds. CloudDeployRelease : Cloud Deploy releases for creating releases in delivery pipelines. CloudDeployRollout : Cloud Deploy rollouts for deploying releases to targets. ComputeCompositeHealthCheck : Compute Engine regional composite health checks for delivering the aggregated health result from health sources to a health destination. ComputeHealthSource : Compute Engine regional health sources for determining the aggregated health status of source resources based on a health aggregation policy. ComputeLicense : Compute Engine licenses for representing billing and aggregate usage data for public and Cloud Marketplace images. ConnectorsConnection : Integration Connectors connections for creating instances of connectors. DLPConnection : Sensitive Data Protection connections for profiling data in locations that require additional configuration. DataMigrationMappingRule : Database Migration Service mapping rules for defining transformations that are applied to entities in the source schema. DatabaseMigrationPrivateConnection : Database Migration Service private connections for establishing private connectivity with your network. DataformWorkspace : Dataform workspaces for creating Git workspaces in Dataform repositories. DataplexAspectType : Knowledge Catalog aspect types for defining templates for the aspects that are attached to entries. DataplexEntryLink : Knowledge Catalog entry links for linking two entries. DataplexMetadataFeed : Knowledge Catalog metadata feeds for publishing metadata changes to Pub/Sub topics. DesignCenterApplication : Application Design Center applications for deploying applications from catalog entries or application templates. DesignCenterApplicationTemplate : Application Design Center application templates for designing applications from components and connections. DesignCenterCatalog : Application Design Center catalogs for collecting templates. DesignCenterCatalogTemplate : Application Design Center catalog templates for adding templates to catalogs. DesignCenterCatalogTemplateRevision : Application Design Center catalog template revisions for managing revisions of templates in catalogs. DesignCenterComponent : Application Design Center components for adding components to application templates. DesignCenterConnection : Application Design Center connections for connecting components in application templates. DesignCenterPolicy : Application Design Center policies for attaching policies that you author outside of Application Design Center to application templates. DesignCenterShare : Application Design Center catalog shares for sharing catalogs between spaces. DesignCenterSpace : Application Design Center spaces for managing teams that build applications. DevConnectInsightsConfig : Developer Connect insights configurations for capturing events from your software development lifecycle. DialogflowCXGenerator : Dialogflow CX generators for defining prompts that are sent to a large language model to generate text. DialogflowCXTool : Dialogflow CX tools for providing actions that playbooks can use to attain their goals. DialogflowCompanionAgent : Dialogflow ES companion agents for configuring the skills and tools of companion agents. DialogflowConversationProfile : Dialogflow ES conversation profiles for defining the services that connect to incoming conversations. DialogflowGenerator : Dialogflow ES generators for configuring large language model generators and when they are triggered in conversations. DialogflowGeneratorEvaluation : Dialogflow ES generator evaluations for evaluating the results of generators. DialogflowSipTrunk : Dialogflow ES SIP trunks for connecting to the Google Telephony platform SIP trunking service. DiscoveryEngineConversation : Agent Search conversations for storing the messages of conversations in data stores. DiscoveryEngineWidgetConfig : Agent Search widget configurations for configuring widgets. FTPUser : Cloud FTP users for configuring user credentials and storage directory mappings on servers. GKEHubFleet : Fleet management fleets for configuring fleet-wide metadata and configuration. GeminiDataAnalyticsConversation : Data Agents conversations for creating conversations with data agents. GeminiDataAnalyticsDataAgent : Data Agents data agents for configuring data analytics agents and their data sources. HypercomputeClusterCluster : Cluster Director clusters for running large-scale, tightly coupled high-performance computing workloads. IAPTunnelDestGroup : Identity-Aware Proxy tunnel destination groups for grouping the CIDR ranges and FQDNs that tunnels apply to. LicenseManagerConfiguration : License Manager configurations for configuring Google SPLA products. LustreInstance : Google Cloud Managed Lustre instances for creating Managed Lustre file system instances. ManagedKafkaSchemaRegistry : Managed Service for Apache Kafka schema registries for creating schema registry instances. MemorystoreACLPolicy : Memorystore for Valkey ACL policies for defining ACL rules. MigrationCenterImportDataFile : Migration Center import data files for adding payload files to import jobs. MigrationCenterImportJob : Migration Center import jobs for importing asset frames. NetAppStoragePool : NetApp Volumes storage pools for providing volumes with a service level and capacity. NetAppVolume : NetApp Volumes volumes for providing file systems that you can mount. NetappQuotaRule : NetApp Volumes quota rules for limiting the disk space that a user or group can use within a volume. NetappReplication : NetApp Volumes replications for replicating volumes between regions. NetworkConnectivityMulticloudDataTransferConfig : Network Connectivity multicloud data transfer configurations for listing the services that you configure for Data Transfer Essentials billing and metering. NetworkConnectivityPolicyBasedRoute : Network Connectivity policy-based routes for routing traffic based on the source IP address, protocol, and other criteria in addition to the destination IP address. NetworkConnectivityServiceConnectionToken : Network Connectivity service connection tokens for generating tokens that are associated with a VPC network. NetworkManagementVPCFlowLogsConfig : Network Intelligence Center VPC Flow Logs configurations for generating VPC Flow Logs. NetworkSecurityMirroringDeploymentGroup : Network Security Integration mirroring deployment groups for aggregating zonal mirroring deployments into a single global mirroring service. NetworkSecurityURLList : Secure Web Proxy URL lists for defining reusable lists of hosts, host patterns, URLs, and URL patterns. NetworkServicesAuthzExtension : Service Extensions authorization extensions for forwarding traffic to a callout backend service to make authorization decisions. ObservabilityLink : Google Cloud Observability links for making datasets accessible to BigQuery through linked datasets. RetailCatalog : AI Commerce Search catalogs for configuring catalogs. SQLAdminBackup : Cloud SQL backups for managing backups of instances. SQLBlueGreenDeployment : Cloud SQL blue-green deployments for setting up blue-green deployments of instances. SecuritycenterEventThreatDetectionCustomModule : Security Command Center Event Threat Detection custom modules for creating custom modules at the organization, folder, or project level. SpannerInstancePartition : Spanner instance partitions for providing isolated sets of resources that databases can define placements on. StorageInsightsDatasetConfig : Storage Insights dataset configurations for configuring the properties of Storage Insights datasets. TranscoderJobTemplate : Transcoder API job templates for defining reusable transcoding job configurations. TranslateDataset : Cloud Translation datasets for hosting the sentence pairs that are used for translation models. VMMigrationGroup : Migrate to Virtual Machines groups for grouping migrating VMs. VMMigrationTargetProject : Migrate to Virtual Machines target projects for defining the target Compute Engine project for a migration or a clone. VectorSearchCollection : Agent Retrieval collections for defining the data and vector schemas of collections. [Doc](https://docs.cloud.google.com/gemini-enterprise-agent-platform/reference/rest/v1/projects.locations.nasJobs) [Doc](https://docs.cloud.google.com/apigee/docs/reference/apis/apihub/rest/v1/projects.locations.dependencies) [Doc](https://docs.cloud.google.com/apigee/docs/reference/apis/apihub/rest/v1/projects.locations.deployments) [Doc](https://docs.cloud.google.com/iam/docs/reference/agentidentity/rest/v1/projects.locations.authProviders) [Doc](https://docs.cloud.google.com/lakehouse/docs/reference/rest/v1/hive.v1.projects.catalogs) [Doc](https://docs.cloud.google.com/lakehouse/docs/reference/rest/v1/hive.v1.projects.catalogs.databases) [Doc](https://docs.cloud.google.com/lakehouse/docs/reference/rest/v1/hive.v1.projects.catalogs.databases.tables) [Doc](https://docs.cloud.google.com/lakehouse/docs/reference/rest/v1/iceberg.v1.restcatalog.extensions.projects.catalogs) [Doc](https://docs.cloud.google.com/lakehouse/docs/reference/rest/v1/iceberg.v1.restcatalog.v1.projects.catalogs.namespaces) [Doc](https://docs.cloud.google.com/gemini-enterprise-cx/insights/reference/rest/v1/projects.locations.conversations) [Doc](https://docs.cloud.google.com/gemini-enterprise-cx/insights/reference/rest/v1/projects.locations.qaScorecards.revisions.qaQuestions) [Doc](https://docs.cloud.google.com/gemini-enterprise-cx/insights/reference/rest/v1/projects.locations.views) [Doc](https://docs.cloud.google.com/gemini-enterprise-cx/cx-agent-studio/reference/rest/v1/projects.locations.apps.tools) [Doc](https://docs.cloud.google.com/gemini-enterprise-cx/cx-agent-studio/reference/rest/v1/projects.locations.apps.toolsets) [Doc](https://docs.cloud.google.com/gemini-enterprise-cx/cx-agent-studio/reference/rest/v1/projects.locations.apps.agents) [Doc](https://docs.cloud.google.com/build/docs/api/reference/rest/v1/projects.locations.builds) [Doc](https://docs.cloud.google.com/deploy/docs/api/reference/rest/v1/projects.locations.deliveryPipelines.releases) [Doc](https://docs.cloud.google.com/deploy/docs/api/reference/rest/v1/projects.locations.deliveryPipelines.releases.rollouts) [Doc](https://docs.cloud.google.com/compute/docs/reference/rest/v1/regionCompositeHealthChecks) [Doc](https://docs.cloud.google.com/compute/docs/reference/rest/v1/regionHealthSources) [Doc](https://docs.cloud.google.com/compute/docs/reference/rest/v1/licenses) [Doc](https://docs.cloud.google.com/integration-connectors/docs/reference/rest/v1/projects.locations.connections) [Doc](https://docs.cloud.google.com/sensitive-data-protection/docs/reference/rest/v2/projects.locations.connections) [Doc](https://docs.cloud.google.com/database-migration/docs/reference/rest/v1/projects.locations.conversionWorkspaces.mappingRules) [Doc](https://docs.cloud.google.com/database-migration/docs/reference/rest/v1/projects.locations.privateConnections) [Doc](https://docs.cloud.google.com/dataform/reference/rest/v1/projects.locations.repositories.workspaces) [Doc](https://docs.cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.aspectTypes) [Doc](https://docs.cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.entryGroups.entryLinks) [Doc](https://docs.cloud.google.com/knowledge-catalog/docs/reference/rest/v1/projects.locations.metadataFeeds) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.applications) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.applicationTemplates) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.catalogs) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.catalogs.templates) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.catalogs.templates.revisions) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.applicationTemplates.components) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.applicationTemplates.components.connections) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.applicationTemplates.policies) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces.catalogs.shares) [Doc](https://docs.cloud.google.com/application-design-center/docs/reference/rest/v1/projects.locations.spaces) [Doc](https://docs.cloud.google.com/developer-connect/docs/api/reference/rest/v1/projects.locations.insightsConfigs) [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3/projects.locations.agents.generators) [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3/projects.locations.agents.tools) [Doc](https://docs.cloud.google.com/dialogflow/es/docs/reference/rest/v2/projects.locations.companionAgents) [Doc](https://docs.cloud.google.com/dialogflow/es/docs/reference/rest/v2/projects.locations.conversationProfiles) [Doc](https://docs.cloud.google.com/dialogflow/es/docs/reference/rest/v2/projects.locations.generators) [Doc](https://docs.cloud.google.com/dialogflow/es/docs/reference/rest/v2/projects.locations.generators.evaluations) [Doc](https://docs.cloud.google.com/dialogflow/es/docs/reference/rest/v2/projects.locations.sipTrunks) [Doc](https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.collections.dataStores.conversations) [Doc](https://docs.cloud.google.com/generative-ai-app-builder/docs/reference/rest/v1/projects.locations.collections.dataStores.widgetConfigs) [Doc](https://docs.cloud.google.com/cloud-ftp/reference/rest/v1/projects.locations.servers.users) [Doc](https://docs.cloud.google.com/kubernetes-engine/fleet-management/docs/reference/rest/v1/projects.locations.fleets) [Doc](https://docs.cloud.google.com/gemini/data-agents/reference/rest/v1/projects.locations.conversations) [Doc](https://docs.cloud.google.com/gemini/data-agents/reference/rest/v1/projects.locations.dataAgents) [Doc](https://docs.cloud.google.com/cluster-director/docs/reference/rest/v1/projects.locations.clusters) [Doc](https://docs.cloud.google.com/iap/docs/reference/rest/v1/projects.iap_tunnel.locations.destGroups) [Doc](https://docs.cloud.google.com/compute/docs/licensemanager/rest/v1/projects.locations.configurations) [Doc](https://docs.cloud.google.com/managed-lustre/docs/reference/rest/v1/projects.locations.instances) [Doc](https://docs.cloud.google.com/managed-service-for-apache-kafka/docs/reference/rest/v1/projects.locations.schemaRegistries) [Doc](https://docs.cloud.google.com/memorystore/docs/valkey/reference/rest/v1/projects.locations.aclPolicies) [Doc](https://docs.cloud.google.com/migration-center/docs/reference/rest/v1/projects.locations.importJobs.importDataFiles) [Doc](https://docs.cloud.google.com/migration-center/docs/reference/rest/v1/projects.locations.importJobs) [Doc](https://docs.cloud.google.com/netapp/volumes/docs/reference/rest/v1/projects.locations.storagePools) [Doc](https://docs.cloud.google.com/netapp/volumes/docs/reference/rest/v1/projects.locations.volumes) [Doc](https://docs.cloud.google.com/netapp/volumes/docs/reference/rest/v1/projects.locations.volumes.quotaRules) [Doc](https://docs.cloud.google.com/netapp/volumes/docs/reference/rest/v1/projects.locations.volumes.replications) [Doc](https://docs.cloud.google.com/network-connectivity/docs/reference/networkconnectivity/rest/v1/projects.locations.multicloudDataTransferConfigs) [Doc](https://docs.cloud.google.com/network-connectivity/docs/reference/networkconnectivity/rest/v1/projects.locations.global.policyBasedRoutes) [Doc](https://docs.cloud.google.com/network-connectivity/docs/reference/networkconnectivity/rest/v1/projects.locations.serviceConnectionTokens) [Doc](https://docs.cloud.google.com/network-intelligence-center/docs/reference/networkmanagement/rest/v1/projects.locations.vpcFlowLogsConfigs) [Doc](https://docs.cloud.google.com/network-security-integration/docs/reference/rest/v1/projects.locations.mirroringDeploymentGroups) [Doc](https://docs.cloud.google.com/secure-web-proxy/docs/reference/network-security/rest/v1/projects.locations.urlLists) [Doc](https://docs.cloud.google.com/service-extensions/docs/reference/rest/v1/projects.locations.authzExtensions) [Doc](https://docs.cloud.google.com/stackdriver/docs/reference/observability/api/rest/v1/projects.locations.buckets.datasets.links) [Doc](https://docs.cloud.google.com/gemini-enterprise-cx/ai-commerce-search/reference/rest/v2/projects.locations.catalogs) [Doc](https://docs.cloud.google.com/sql/docs/mysql/admin-api/rest/v1/Backups) [Doc](https://docs.cloud.google.com/sql/docs/mysql/admin-api/rest/v1/blueGreenDeployments) [Doc](https://docs.cloud.google.com/security-command-center/docs/reference/rest/v1/organizations.eventThreatDetectionSettings.customModules) [Doc](https://docs.cloud.google.com/spanner/docs/reference/rest/v1/projects.instances.instancePartitions) [Doc](https://docs.cloud.google.com/storage/docs/insights/reference/rest/v1/projects.locations.datasetConfigs) [Doc](https://docs.cloud.google.com/transcoder/docs/reference/rest/v1/projects.locations.jobTemplates) [Doc](https://docs.cloud.google.com/translate/docs/reference/rest/v3/projects.locations.datasets) [Doc](https://docs.cloud.google.com/migrate/virtual-machines/docs/5.0/reference/rest/v1/projects.locations.groups) [Doc](https://docs.cloud.google.com/migrate/virtual-machines/docs/5.0/reference/rest/v1/projects.locations.targetProjects) [Doc](https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/vector-search-2/reference/rest/v1/projects.locations.collections)
-- **[Feature]**: New Fields: ComputeBackendService ( #16211 ) Added support for the spec.strongSessionAffinityCookie field. ContainerCluster ( #15980 ) Added support for the spec.addonsConfig.rayOperatorConfig field. FirestoreDatabase ( #12446 ) Added support for the spec.type field. FirestoreIndex ( #12446 ) Added support for the spec.apiScope field. MemorystoreInstance ( #15519 ) Added support for the spec.zoneDistributionConfig.zones and status.observedState.zoneDistributionConfig.activeZones fields. ComputeBackendService ( #16211 ) Added support for the spec.strongSessionAffinityCookie field. ContainerCluster ( #15980 ) Added support for the spec.addonsConfig.rayOperatorConfig field. FirestoreDatabase ( #12446 ) Added support for the spec.type field. FirestoreIndex ( #12446 ) Added support for the spec.apiScope field. MemorystoreInstance ( #15519 ) Added support for the spec.zoneDistributionConfig.zones and status.observedState.zoneDistributionConfig.activeZones fields. [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/compute/computebackendservice) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16211) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/container/containercluster) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15980) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/firestore/firestoredatabase) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/12446) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/firestore/firestoreindex) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/memorystore/memorystoreinstance) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15519)
-- **[Change]**: Reconciliation Improvements: Added support for direct reconciliation to an additional resource, with opt-in behavior. The API is unchanged. To use the direct reconciler, add the alpha.cnrm.cloud.google.com/reconciler: direct annotation to the corresponding Config Connector object. The following resource now has direct reconciliation support: AppEngineDomainMapping
-- **[Feature]**: New Features: AlloyDBCluster ( #16892 ) Added support for the POSTGRES_19 database version in the spec.databaseVersion field. Updated the operator to immediately restart the Config Connector manager when the experimental spec.experiments.multiClusterLease field changes. In namespaced mode, all namespace managers apply the change immediately instead of waiting for the next periodic reconciliation ( #16345 ). Raised the default memory request and limit for the experimental multi-cluster syncer-controller-manager component from 64Mi / 128Mi to 256Mi / 1Gi to prevent out-of-memory restarts ( #16574 ). AlloyDBCluster ( #16892 ) Added support for the POSTGRES_19 database version in the spec.databaseVersion field. Updated the operator to immediately restart the Config Connector manager when the experimental spec.experiments.multiClusterLease field changes. In namespaced mode, all namespace managers apply the change immediately instead of waiting for the next periodic reconciliation ( #16345 ). Raised the default memory request and limit for the experimental multi-cluster syncer-controller-manager component from 64Mi / 128Mi to 256Mi / 1Gi to prevent out-of-memory restarts ( #16574 ). [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/alloydb/alloydbcluster) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16892) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16345) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16574)
-- **[Fixed]**: Bug Fixes: ComputeBackendBucketSignedURLKey ( #15069 ) Fixed a reconciliation failure that occurred after the controller restarted. ContainerNodePool ( #16434 ) Fixed an infinite update loop caused by GKE-managed goog-gke* labels, such as goog-gke-node-pool-provisioning-model , in the spec.nodeConfig.resourceLabels field. RedisCluster ( #15609 ) Fixed an issue where reconciliation cleared cluster endpoints when the spec.clusterEndpoints field was unset, which removed user-created Private Service Connect connections and left the resource in the Ready=False state. SQLInstance ( #15518 ) Fixed an issue where database version upgrades of Cloud SQL instances were skipped. Fixed an issue where DiscoveryEngine direct controllers failed with an HTTP 400 INVALID_ARGUMENT error when the spec.location field was set to a non-global multi-region. Requests route to the appropriate regional API endpoint ( #16814 ). Fixed an issue in experimental multi-cluster leader election where standby clusters didn't receive the leader's spec.resourceID field, which could cause duplicate resources after failover for kinds with service-generated IDs, such as MonitoringGroup ( #16432 ). Fixed crash loops in the experimental standby KRMSyncer controller when it watched resource kinds that weren't installed on the cluster ( #16446 ). Fixed an issue where direct controllers sent Kubernetes-specific label keys from the metadata.labels field to Google Cloud APIs, which could cause the APIs to reject requests ( #15528 ). Fixed an issue where direct controllers issued redundant Kubernetes status updates when the computed status was unchanged ( #15079 ). ComputeBackendBucketSignedURLKey ( #15069 ) Fixed a reconciliation failure that occurred after the controller restarted. ContainerNodePool ( #16434 ) Fixed an infinite update loop caused by GKE-managed goog-gke* labels, such as goog-gke-node-pool-provisioning-model , in the spec.nodeConfig.resourceLabels field. RedisCluster ( #15609 ) Fixed an issue where reconciliation cleared cluster endpoints when the spec.clusterEndpoints field was unset, which removed user-created Private Service Connect connections and left the resource in the Ready=False state. SQLInstance ( #15518 ) Fixed an issue where database version upgrades of Cloud SQL instances were skipped. Fixed an issue where DiscoveryEngine direct controllers failed with an HTTP 400 INVALID_ARGUMENT error when the spec.location field was set to a non-global multi-region. Requests route to the appropriate regional API endpoint ( #16814 ). Fixed an issue in experimental multi-cluster leader election where standby clusters didn't receive the leader's spec.resourceID field, which could cause duplicate resources after failover for kinds with service-generated IDs, such as MonitoringGroup ( #16432 ). Fixed crash loops in the experimental standby KRMSyncer controller when it watched resource kinds that weren't installed on the cluster ( #16446 ). Fixed an issue where direct controllers sent Kubernetes-specific label keys from the metadata.labels field to Google Cloud APIs, which could cause the APIs to reject requests ( #15528 ). Fixed an issue where direct controllers issued redundant Kubernetes status updates when the computed status was unchanged ( #15079 ). [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15069) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/container/containernodepool) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16434) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/redis/rediscluster) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15609) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/sql/sqlinstance) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15518) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16814) [Doc](https://docs.cloud.google.com/config-connector/docs/reference/resource-docs/monitoring/monitoringgroup) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16432) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/16446) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15528) [Doc](https://github.com/GoogleCloudPlatform/k8s-config-connector/pull/15079)
+### Cloud Scheduler
+- **[Deprecated]**: Cloud Scheduler is deprecating a legacy authentication method used by some jobs
+that target Pub/Sub. Starting January 19, 2027, Cloud Scheduler will authenticate
+to Pub/Sub only by using the Cloud Scheduler service agent. This change takes
+effect gradually across regions. If your service agent already has the Cloud Scheduler Service Agent role
+( roles/cloudscheduler.serviceAgent ), no action is required. For more information,
+see Cloud Scheduler deprecations . [Doc](https://docs.cloud.google.com/scheduler/docs/deprecations#legacy-pubsub-auth)
 
-### Dataform
-- **[Feature]**: You can now create workflow property graphs to model relational tables and views as graph nodes and edges.
-This feature is in Preview . [Doc](https://docs.cloud.google.com/dataform/docs/create-property-graphs) [Doc](https://cloud.google.com/products#product-launch-stages)
+### Compute Engine
+- **[Feature]**: Generally available : High performance networking (HPN) toolkit
+distributes Google-qualified Cloud RDMA kernel drivers and rdma-core user-space packages across supported Linux distributions (Ubuntu LTS, Debian,
+Rocky Linux, and RHEL) on Compute Engine instances, including coexistence mode
+with NVIDIA DOCA-OFED on multi-NIC GPU instances. For more information, see Install HPN toolkit for Cloud RDMA drivers and Using the IRDMA Cloud RDMA driver . [Doc](https://docs.cloud.google.com/compute/docs/networking/install-hpn-toolkit) [Doc](https://docs.cloud.google.com/compute/docs/networking/using-irdma)
 
-### Dialogflow
-- **[Change]**: In Dialogflow CX, the Execution Sequence list in QueryResult.diagnostic_info limits response size for large responses: individual top-level parameter values
-larger than 64 KiB are replaced with a byte-size omission note (full
-final-turn values remain in QueryResult.parameters ), and if the sequence still
-exceeds 1 MiB, it retains the initial state step and as many of the most recent
-steps as fit with an omission summary marker in between. [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3/QueryResult#FIELDS.diagnostic_info)
-- **[Deprecated]**: The legacy Dialogflow ES Slack test-bot integration ( Test In Slack / @dialogflow-bot ) is deprecated and
-no longer processes webhook events or starts new test-bot sessions (start
-requests fail with FAILED_PRECONDITION ). Customer-owned Slack apps
-configured through the Slack Developer Console are unaffected. [Doc](https://docs.cloud.google.com/dialogflow/es/docs/integrations/slack)
-- **[Feature]**: Dialogflow CX virtual-agent sessions using Participants.BidiStreamingAnalyzeContent support bidirectional streaming connections of up to 30 minutes, increased
-from 15 minutes. [Doc](https://docs.cloud.google.com/dialogflow/es/docs/reference/rpc/google.cloud.dialogflow.v2#google.cloud.dialogflow.v2.Participants.BidiStreamingAnalyzeContent)
-- **[Breaking]**: In Dialogflow CX, the $sys.func.SUBSTITUTE , $sys.func.JOIN ,
-and $sys.func.CONCATENATE system functions enforce a maximum output length of 1,000,000 characters and
-fail with an error when exceeded. $sys.func.SUBSTITUTE also fails if a
-replacement string's $ character count multiplied by a match length exceeds
-1,000,000 characters, even if the expanded output would fit. [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/reference/system-functions#func-substitute) [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/reference/system-functions#func-join) [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/reference/system-functions#func-concatenate)
-- **[Security]**: The Dialogflow ES Dialogflow Messenger webhook strips caller-supplied session fields and non-public request and
-response fields. It also restricts
-incoming DetectIntentRequest payloads to the fields sent by the Dialogflow
-Messenger widget ( queryInput.text with text and languageCode , queryInput.event with name , parameters , and languageCode , and queryParams.timeZone , queryParams.geoLocation , and queryParams.payload ),
-dropping other fields such as queryParams.contexts and rejecting requests missing text or event input with HTTP 400 Bad Request . [Doc](https://docs.cloud.google.com/dialogflow/es/docs/integrations/dialogflow-messenger)
-- **[Feature]**: In Dialogflow CX, you can enable advanced timeout-based end of speech sensitivity ( use_timeout_based_endpointing ) independently at the flow, page, parameter
-(API), playbook, and playbook handler fulfillment levels without enabling it at
-the agent level first. In the console, clicking Customize on a lower-level
-resource initializes its speech settings from the inherited upper level and
-lets you enable or disable timeout-based endpointing per level. [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/concept/advanced-speech#advanced-end-of-speech-sensitivity)
-- **[Breaking]**: Dialogflow CX no longer includes raw value
-authentication credentials (API keys, OAuth client secrets, bearer tokens,
-username/password, and static HTTP Authorization headers) when exporting
-agents, flows, playbooks, or tools. Migrate affected webhooks and OpenAPI tools to Secret Manager authentication to preserve credentials across export and
-restore workflows. If you previously exported agents, flows, playbooks, or
-tools containing raw credentials, review those exports and rotate any exposed
-credentials. Additionally, Playbooks.ImportPlaybook clears embedded raw authentication credentials from imported playbook tools
-(including playbooks exported before December 14, 2026), retaining only Secret
-Manager references and pure $session.params.<path> or $request.payload.<path> parameter references for bearer tokens and connector
-end-user authentication. For imported OAuth tools, client_id is also cleared
-and must be re-entered after import, even when client_secret uses Secret
-Manager. [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/concept/webhook#secret-manager-auth) [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/concept/playbook/tool#secret-manager-auth) [Doc](https://docs.cloud.google.com/dialogflow/cx/docs/reference/rest/v3/projects.locations.agents.playbooks/import)
-
-### Firestore
-- **[Feature]**: The maximum document size for Firestore Enterprise edition databases
-has been increased to 16 MiB.
-- **[Feature]**: Firestore Enterprise edition databases can now enable both the Firestore API
-and the MongoDB compatibility API. For more information, see Update database configuration . [Doc](https://docs.cloud.google.com/firestore/native/docs/manage-databases#update_database_configuration)
-- **[Feature]**: Firestore databases using the Firestore API
-can now enable or disable real-time updates. For more information,
-see Enable or disable real-time updates . [Doc](https://docs.cloud.google.com/firestore/native/docs/manage-databases#update-realtime-updates)
-
-### Firestore with MongoDB compatibility
-- **[Feature]**: Firestore Enterprise edition databases can now enable both the Firestore API
-and the MongoDB compatibility API. For more information, see Update database configuration . [Doc](https://docs.cloud.google.com/firestore/mongodb-compatibility/docs/create-databases#update_database_configuration)
+### Container Optimized OS
+- **[Change]**: Backported more kernel commits for Vera.
+- **[Change]**: Updated the Linux kernel to v6.18.67.
+- **[Feature]**: Added support for loading the arm_smmuv3_pmu module.
+- **[Fixed]**: Added support for NVIDIA driver v595.112.13.
+- **[Fixed]**: Added the vm.migrate_batch_max kernel sysctl to configure page migration batch size.
+- **[Fixed]**: Backported google-guest-agent 20261204.00 security fixes.
+- **[Fixed]**: Backported guest-agent 20261204.00 security fixes.
+- **[Fixed]**: Fixed Docker image pull failures for kaniko/sparse layers.
+- **[Fixed]**: Pre-configure Docker bridge IP 169.254.123.1/24 on GKE COS.
+- **[Fixed]**: Upgraded app-arch/unzip to v6.0_p31-r1.
+- **[Fixed]**: Upgraded app-containers/docker-credential-helpers to v0.9.13.
+- **[Fixed]**: Upgraded app-shells/dash to v0.5.13.6-r1.
+- **[Fixed]**: Upgraded dev-libs/libyaml to v0.2.7.
+- **[Fixed]**: Upgraded dev-libs/xxhash to v0.8.4.
+- **[Security]**: Fixed CVE-2025-15367, CVE-2026-4360, CVE-2026-4786 in dev-lang/python.
+- **[Security]**: Fixed CVE-2025-54410 in docker-credential-gcr.
+- **[Security]**: Fixed CVE-2026-106586 in net-misc/openssh.
+- **[Security]**: Fixed CVE-2026-10722 in docker.
+- **[Security]**: Fixed CVE-2026-128085 in containerd.
+- **[Security]**: Fixed CVE-2026-128085 in cri-tools.
+- **[Security]**: Fixed CVE-2026-128085 in google-osconfig-agent.
+- **[Security]**: Fixed CVE-2026-128085 in guest-agent.
+- **[Security]**: Fixed CVE-2026-128085 in node-problem-detector.
+- **[Security]**: Fixed CVE-2026-128085, CVE-2025-11065 in kubernetes.
+- **[Security]**: Fixed CVE-2026-16599 in net-misc/wget.
+- **[Security]**: Fixed CVE-2026-49835, CVE-2026-128085, CVE-2026-49834 in docker.
+- **[Security]**: Fixed CVE-2026-61801 in runc.
+- **[Security]**: Fixed CVE-2026-6791, CVE-2026-86805, CVE-2026-8674 in sys-libs/glibc.
+- **[Security]**: Fixed CVE-2026-69248 in dev-python/cryptography.
+- **[Security]**: Fixed CVE-2026-81870 in cri-tools.
+- **[Security]**: Fixed CVE-2026-81870 in kubernetes.
+- **[Security]**: Fixed CVE-2026-95838, CVE-2026-53495, CVE-2026-61801, CVE-2026-53493 in google-osconfig-agent.
+- **[Change]**: Runtime sysctl changes: Added: vm.migrate_batch_max: 512 Added: vm.migrate_batch_max: 512
+- **[Change]**: Updated the Linux kernel to v6.12.121.
+- **[Fixed]**: Added support for NVIDIA driver v580.196.07.
+- **[Fixed]**: Added support for NVIDIA driver v580.196.11.
+- **[Fixed]**: Added support for NVIDIA driver v595.112.07.
+- **[Fixed]**: Added support for NVIDIA driver v595.112.13.
+- **[Fixed]**: Added the vm.migrate_batch_max kernel sysctl to configure page migration batch size.
+- **[Fixed]**: Backported google-guest-agent 20261204.00 security fixes.
+- **[Fixed]**: Backported guest-agent 20261204.00 security fixes.
+- **[Fixed]**: Upgraded app-arch/lz4 to v1.11.1.
+- **[Fixed]**: Upgraded app-arch/unzip to v6.0_p31-r1.
+- **[Fixed]**: Upgraded app-misc/ca-certificates to v20260816.3.131.1-r1.
+- **[Fixed]**: Upgraded app-shells/dash to v0.5.13.6-r1.
+- **[Fixed]**: Upgraded net-libs/libtirpc to v1.3.8.
+- **[Fixed]**: Upgraded sys-libs/libxcrypt to v4.4.38-r1.
+- **[Fixed]**: Upgraded sys-libs/zlib to v1.4.
+- **[Security]**: Fixed CVE-2025-15366 in dev-lang/python.
+- **[Security]**: Fixed CVE-2025-54410, CVE-2026-81870, CVE-2026-128085 in cri-tools.
+- **[Security]**: Fixed CVE-2026-128085 in cos-extensions.
+- **[Security]**: Fixed CVE-2026-128085 in google-osconfig-agent.
+- **[Security]**: Fixed CVE-2026-128085 in node-problem-detector.
+- **[Security]**: Fixed CVE-2026-39882 in docker.
+- **[Security]**: Fixed CVE-2026-39882, CVE-2026-81870, CVE-2026-10722 in containerd.
+- **[Security]**: Fixed CVE-2026-42250 in app-arch/bzip2.
+- **[Security]**: Fixed CVE-2026-61801 in runc.
+- **[Security]**: Fixed CVE-2026-61801, CVE-2026-128085 in containerd.
+- **[Security]**: Fixed CVE-2026-6791, CVE-2026-19542 in sys-libs/glibc.
+- **[Security]**: Fixed CVE-2026-81870 in google-osconfig-agent.
+- **[Security]**: Fixed CVE-2026-81870 in kubernetes.
+- **[Security]**: Fixed CVE-2026-81870, CVE-2026-128085 in guest-agent.
+- **[Security]**: Fixed CVE-2026-86805 in sys-libs/glibc.
+- **[Change]**: Runtime sysctl changes: Added: vm.migrate_batch_max: 512 Added: vm.migrate_batch_max: 512
+- **[Change]**: Fixed container creation failure when publishing ports without specifying an explicit host port.
+- **[Change]**: Updated the Linux kernel to v6.6.164.
+- **[Fixed]**: Added the vm.migrate_batch_max kernel sysctl to configure page migration batch size.
+- **[Fixed]**: Backported google-guest-agent 20261204.00 security fixes.
+- **[Fixed]**: Backported guest-agent 20261204.00 security fixes.
+- **[Fixed]**: Upgraded app-arch/unzip to v6.0_p31-r1.
+- **[Fixed]**: Upgraded app-shells/dash to v0.5.13.6-r1.
+- **[Fixed]**: Upgraded dev-libs/libyaml to v0.2.7.
+- **[Fixed]**: Upgraded sys-fs/mdadm to v4.6-r1.
+- **[Fixed]**: Upgraded sys-libs/zlib to v1.4.
+- **[Security]**: Fixed CVE-2025-54410 in docker-credential-gcr.
+- **[Security]**: Fixed CVE-2025-54410, CVE-2026-81870, CVE-2026-128085 in cri-tools.
+- **[Security]**: Fixed CVE-2025-8869 in dev-python/ensurepip-pip.
+- **[Security]**: Fixed CVE-2026-106582 in net-misc/openssh.
+- **[Security]**: Fixed CVE-2026-128085 in google-guest-agent.
+- **[Security]**: Fixed CVE-2026-128085 in guest-agent.
+- **[Security]**: Fixed CVE-2026-128085 in node-problem-detector.
+- **[Security]**: Fixed CVE-2026-128085, CVE-2026-81870 in containerd.
+- **[Security]**: Fixed CVE-2026-42250 in app-arch/bzip2.
+- **[Security]**: Fixed CVE-2026-49834, CVE-2026-128085 in docker.
+- **[Security]**: Fixed CVE-2026-54872 in dev-libs/openssl.
+- **[Security]**: Fixed CVE-2026-59890 in dev-python/ensurepip-setuptools.
+- **[Security]**: Fixed CVE-2026-61801 in google-osconfig-agent.
+- **[Security]**: Fixed CVE-2026-61801 in runc.
+- **[Security]**: Fixed CVE-2026-61801, CVE-2026-39882 in containerd.
+- **[Security]**: Fixed CVE-2026-6357, CVE-2026-3219 in dev-python/ensurepip-pip.
+- **[Security]**: Fixed CVE-2026-6791 in sys-libs/glibc.
+- **[Security]**: Fixed CVE-2026-81870 in kubernetes.
+- **[Change]**: Runtime sysctl changes: Added: vm.migrate_batch_max: 512 Added: vm.migrate_batch_max: 512
+- **[Security]**: Upgraded docker Go dependencies to fix CVE-2026-54787, CVE-2026-81870.
+- **[Change]**: Backported more kernel commits for Vera.
+- **[Fixed]**: Added the vm.migrate_batch_max kernel sysctl to configure page migration batch size.
+- **[Breaking]**: Disabled AF_ALG in the Linux kernel. This is a breaking change for programs which used the AF_ALG interface to access the kernel's cryptography API. It is recommended that those programs migrate to using userspace cryptography APIs instead.
+- **[Fixed]**: Pre-configure Docker bridge IP 169.254.123.1/24 on GKE COS.
+- **[Fixed]**: Upgraded app-arch/unzip to v6.0_p31-r1.
+- **[Fixed]**: Upgraded app-shells/dash to v0.5.13.6-r1.
+- **[Fixed]**: Upgraded dev-libs/libyaml to v0.2.7.
+- **[Fixed]**: Upgraded google-guest-agent to v20261204.00.
+- **[Fixed]**: Upgraded guest-agent to v20261204.00.
+- **[Fixed]**: Upgraded sys-fs/cryptsetup to v2.8.9 and disabled AF_ALG kernel crypto usage.
+- **[Security]**: Fixed CVE-2025-54410 in docker-credential-gcr.
+- **[Security]**: Fixed CVE-2026-128085 in containerd.
+- **[Security]**: Fixed CVE-2026-128085 in cos-extensions.
+- **[Security]**: Fixed CVE-2026-128085 in cri-tools.
+- **[Security]**: Fixed CVE-2026-128085 in docker.
+- **[Security]**: Fixed CVE-2026-128085 in node-problem-detector.
+- **[Security]**: Fixed CVE-2026-128085, CVE-2025-11065 in kubernetes.
+- **[Security]**: Fixed CVE-2026-18654 in app-admin/awscli.
+- **[Security]**: Fixed CVE-2026-19542 in sys-libs/glibc.
+- **[Security]**: Fixed CVE-2026-61801 in google-osconfig-agent.
+- **[Security]**: Fixed CVE-2026-61801 in runc.
+- **[Security]**: Fixed CVE-2026-69248 in dev-python/cryptography.
+- **[Security]**: Fixed CVE-2026-81870 in cri-tools.
+- **[Security]**: Fixed CVE-2026-81870 in kubernetes.
+- **[Security]**: Fixed CVE-2026-95838, CVE-2026-53495, CVE-2026-53493, CVE-2026-128085 in google-osconfig-agent.
+- **[Change]**: Runtime sysctl changes: Added: vm.migrate_batch_max: 512 Added: vm.migrate_batch_max: 512
+- **[Change]**: Updated the Linux kernel to v6.12.121.
+- **[Fixed]**: Added the vm.migrate_batch_max kernel sysctl to configure page migration batch size.
+- **[Fixed]**: Backported google-guest-agent 20261204.00 security fixes.
+- **[Fixed]**: Backported guest-agent 20261204.00 security fixes.
+- **[Security]**: Fixed CVE-2025-0838 in dev-cpp/abseil-cpp.
+- **[Security]**: Fixed CVE-2025-54410 in docker-credential-gcr.
+- **[Security]**: Fixed CVE-2026-128085 in cos-extensions.
+- **[Security]**: Fixed CVE-2026-128085 in cri-tools.
+- **[Security]**: Fixed CVE-2026-128085 in node-problem-detector.
+- **[Security]**: Fixed CVE-2026-13769 in app-admin/awscli.
+- **[Security]**: Fixed CVE-2026-42250 in app-arch/bzip2.
+- **[Security]**: Fixed CVE-2026-61801 in runc.
+- **[Security]**: Fixed CVE-2026-6357 in dev-python/ensurepip-pip.
+- **[Security]**: Fixed CVE-2026-6791 in sys-libs/glibc.
+- **[Security]**: Fixed CVE-2026-73281, CVE-2026-106552 in net-misc/openssh.
+- **[Security]**: Fixed CVE-2026-81870 in cri-tools.
+- **[Security]**: Fixed CVE-2026-81870 in kubernetes.
+- **[Security]**: Fixed CVE-2026-95838, CVE-2026-53493, CVE-2026-128085, CVE-2026-45571, CVE-2026-61801 in google-osconfig-agent.
+- **[Change]**: Runtime sysctl changes: Added: vm.migrate_batch_max: 512 Changed: net.ipv4.udp_mem: 188034   250714  376068 -> 188034    250715  376068 Added: vm.migrate_batch_max: 512 Changed: net.ipv4.udp_mem: 188034   250714  376068 -> 188034    250715  376068
 
 ### Gemini Enterprise
-- **[Feature]**: Gemini Enterprise: Extend session time for mobile app sign-ins with
-third-party identity providers When users sign in to the Gemini Enterprise mobile app using a third-party
-identity provider with Workforce Identity Federation, you can configure the
-maximum session length for up to 90 days. Previously, you could configure
-sessions for up to 12 hours. The default session length remains 1 hour. This feature is generally available (GA). For more information, see Extend mobile app sessions . [Doc](https://docs.cloud.google.com/gemini/enterprise/docs/configure-identity-provider#extended-mobile-sessions)
-- **[Feature]**: Gemini Enterprise: Gemini Nano Banana 3 for image generation Gemini Nano Banana 3 is generally available (GA) for image generation in the
-Gemini Enterprise app: Gemini Enterprise Standard and Plus editions : Gemini Nano Banana 3 is
-turned off by default. To make it available to users, an administrator can
-turn on the Gemini Nano Banana 3 toggle in the feature controls. Gemini Enterprise Business edition : Gemini Nano Banana 3 is the
-image generation model. Gemini Enterprise Standard and Plus editions : Gemini Nano Banana 3 is
-turned off by default. To make it available to users, an administrator can
-turn on the Gemini Nano Banana 3 toggle in the feature controls. Gemini Enterprise Business edition : Gemini Nano Banana 3 is the
-image generation model. Gemini Nano Banana 3 is only available in the Global region, so it doesn't meet
-data residency (DRZ) or machine learning (ML) processing requirements in US or
-EU regions. For more information about feature controls, see Manage features on the web app . [Doc](https://docs.cloud.google.com/gemini/enterprise/docs/manage-web-app-features)
+- **[Feature]**: Gemini: Google Antigravity for Gemini Team and Google Workspace Google Antigravity is available for Gemini Team Standard and Premium plans and
+eligible Google Workspace plans: Admin controls : You can manage Antigravity access in the Google Admin console and configure security,
+feature, and model policies in the Gemini admin console . Access is turned on
+by default unless an administrator turned it off. Quotas and prepaid credits : Gemini Team plans include per-user weekly
+usage quotas with optional pooled pay-as-you-go prepaid credits. Eligible
+Google Workspace plans use pooled prepaid credits. For setup, eligibility, and billing details, see Set up and manage Google Antigravity . [Doc](https://admin.google.com) [Doc](https://gemini.admin.google.com) [Doc](https://docs.cloud.google.com/gemini-enterprise/client/team/admin/manage-antigravity)
 
 ### Gemini Enterprise Agent Platform
-- **[Fixed]**: CodeMender updates (v0.28.0) This release introduces updates to CodeMender: Enhanced reporting and HTML dashboard : Upgraded cm report with filtering, grouping, run views, --first-seen-since , --project attribution, and a refreshed HTML dashboard. Import filtering : Added --exclude , --ignore-file , and --use-cmignore flags to cm report import for excluding paths during report ingestion. Security : Hardened execution sandbox and workspace path protections during scanning, verification, and remediation. We recommend upgrading to v0.28.0. Bug fixes : Respected server retry backoff ( RetryInfo ) across CLI commands and session polling. Added validation for scan.extensions.include entries in project configuration files. Fixed an issue where unexpected client disconnections during process termination or memory exhaustion caused uncaught socket connection errors. Respected server retry backoff ( RetryInfo ) across CLI commands and session polling. Added validation for scan.extensions.include entries in project configuration files. Fixed an issue where unexpected client disconnections during process termination or memory exhaustion caused uncaught socket connection errors. For more information, see the CodeMender documentation . [Doc](https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents/codemender)
+- **[Feature]**: Decisions API and Gemini Decision 2 (Preview) The Decisions API and Gemini Decision 2 ( gemini-decision-2 ) are available in Preview on the Gemini
+platform. The Decisions API provides a single-pass interface for high-throughput
+classification, routing, gating, and rubric-scoring workloads: Typed question batching with zero output tokens : Evaluates 1 to 1,000
+named yes-or-no ( noul ), multiple-choice ( choice ), and rubric-scored
+( score ) questions against shared text, image, audio, video, and PDF
+document input in a single prefill pass. Supports 2 to 255 options or
+ordered levels and returns calibrated probabilities and confidence values
+with 0 generated output tokens. Endpoints, SDKs, and governance : Available on the global , us ( aiplatform.us.rep.googleapis.com ), and eu ( aiplatform.eu.rep.googleapis.com ) endpoints ( v1 and v1beta1 ) with
+Standard PayGo on shared capacity and Priority PayGo. Accessible through
+REST and the Google Gen AI SDK ( 3.2.0 or later) using decisions.create in Python, TypeScript, and JavaScript. Supports VPC Service Controls, Cloud
+Audit Logs Data Access audit logging, and synchronous input safety filtering
+through prompt_feedback . Typed question batching with zero output tokens : Evaluates 1 to 1,000
+named yes-or-no ( noul ), multiple-choice ( choice ), and rubric-scored
+( score ) questions against shared text, image, audio, video, and PDF
+document input in a single prefill pass. Supports 2 to 255 options or
+ordered levels and returns calibrated probabilities and confidence values
+with 0 generated output tokens. Endpoints, SDKs, and governance : Available on the global , us ( aiplatform.us.rep.googleapis.com ), and eu ( aiplatform.eu.rep.googleapis.com ) endpoints ( v1 and v1beta1 ) with
+Standard PayGo on shared capacity and Priority PayGo. Accessible through
+REST and the Google Gen AI SDK ( 3.2.0 or later) using decisions.create in Python, TypeScript, and JavaScript. Supports VPC Service Controls, Cloud
+Audit Logs Data Access audit logging, and synchronous input safety filtering
+through prompt_feedback . To get started with gemini-decision-2 , see the Decisions API overview , Evaluate structured decisions with the Decisions API ,
+and Gemini Decision 2 . [Doc](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions) [Doc](https://docs.cloud.google.com/gemini/platform/models/gemini/decision) [Doc](https://cloud.google.com/products#product-launch-stages) [Doc](https://docs.cloud.google.com/gemini/platform/models/capabilities/decisions/developer-guide)
+- **[Feature]**: Preview : Use
+environment-based agent evaluation in Harbor sandboxes to test agents on
+multi-step tasks (such as shell, file, skill, and coding tasks) inside isolated
+containers in your Google Cloud project. Evaluation runs grade both
+deterministic verifier outcomes and execution trajectories, and you can
+optionally score coding tasks with the coding_quality_v1 metric. Environment-based evaluation is available through the v1beta1 REST API
+and Google Cloud console, with dataset import in the agentplatform module of google-cloud-aiplatform 2.11.0 and later. Preview runs use the antigravity-cli harness, a regional endpoint ( global isn't supported), and a
+run-as service account that you manage. End-to-end customer-managed encryption
+keys (CMEK) and VPC Service Controls aren't supported. For more information, see Evaluate agents in Harbor sandboxes . [Doc](https://cloud.google.com/products#product-launch-stages) [Doc](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/rubric-metric-details#coding-quality) [Doc](https://docs.cloud.google.com/gemini-enterprise-agent-platform/optimize/evaluation/evaluate-harbor)
+
+### Google Distributed Cloud (software only) for VMware
+- **[Announcement]**: Google Distributed Cloud (software only) for VMware 1.36.400-gke.397 is now available
+for download. To upgrade, see Upgrade clusters .
+Google Distributed Cloud 1.36.400-gke.397 runs on Kubernetes v1.36.8-gke.200. If you use a third-party storage vendor, check the listing of our
+previously-qualified storage partners . After a release, it takes approximately 7 to 14 days for the version to become
+available for use with GKE On-Prem API clients: the Google Cloud console, the
+gcloud CLI, and Terraform. [Doc](https://docs.cloud.google.com/kubernetes-engine/distributed-cloud/vmware/docs/how-to/upgrading.md) [Doc](https://docs.cloud.google.com/kubernetes-engine/enterprise/docs/resources/partner-storage)
+- **[Feature]**: The following changes were added in 1.36.400-gke.397: Upgraded containerd from version 2.2 to 2.3.
+- **[Fixed]**: The following issues were fixed in 1.36.400-gke.397: Fixed vulnerabilities listed in Vulnerability fixes . Fixed an issue where the toolbox debugging command ( sudo toolbox ) was
+unavailable on Ubuntu nodes. For more information, see Debugging node issues . Fixed an issue where upgrading an advanced cluster that was previously updated
+from a non-advanced cluster caused kube-apiserver to kubelet proxy
+requests to fail with 403 Forbidden due to a missing system:kube-apiserver-admin ClusterRoleBinding . [Doc](https://docs.cloud.google.com/kubernetes-engine/distributed-cloud/vmware/docs/vulnerabilities) [Doc](https://docs.cloud.google.com/kubernetes-engine/distributed-cloud/vmware/docs/troubleshooting/toolbox)
+
+### Google Distributed Cloud (software only) for bare metal
+- **[Announcement]**: Google Distributed Cloud (software only) for bare metal 1.36.400-gke.397 is now available for
+download. To upgrade, see Upgrade clusters .
+Google Distributed Cloud for bare metal
+1.36.400-gke.397 runs on Kubernetes v1.36.8-gke.200. After a release, it takes approximately 7 to 14 days for the version to become
+available for installations or upgrades with the GKE On-Prem API clients: the
+Google Cloud console, the gcloud CLI, and Terraform. If you use a third-party storage vendor, check the listing of our
+previously-qualified storage partners . [Doc](how-to/upgrade) [Doc](https://docs.cloud.google.com/kubernetes-engine/enterprise/docs/resources/partner-storage)
+- **[Feature]**: The following changes were added in 1.36.400-gke.397: Updated containerd registry hosts configuration so that GCR image pull
+token rotation no longer restarts containerd when registry mirrors or
+node-level private registries are configured, and registry mirrors are tried
+in the specified order. Upgraded containerd from version 2.2 to 2.3. Updated the etcd-defrag , csi-snapshot-controller , and localpv-provisioner components in the kube-system namespace to set CPU
+and memory requests and memory limits in all cluster profiles.
+- **[Fixed]**: The following issues were fixed in 1.36.400-gke.397: Fixed vulnerabilities listed in Vulnerability fixes . Fixed an issue where machine-init timed out and retried in a loop,
+primarily on Red Hat Enterprise Linux (RHEL) and Rocky Linux worker nodes,
+by increasing the SELinux policy reload check timeout from 30 to 120
+seconds. Fixed an issue where bmctl nodeagent rotate-credentials failed for clusters
+in custom namespaces even when the --namespace flag was specified, and
+added --namespace support to bmctl nodeagent deploy . [Doc](https://docs.cloud.google.com/kubernetes-engine/distributed-cloud/bare-metal/docs/vulnerabilities)
 
 ### Google Kubernetes Engine
-- **[Feature]**: The reconcileConnections field on the ServiceAttachment custom resource is
-generally available in Standard and Autopilot clusters that run GKE version
-1.36.0-gke.2459000 or later. Use this field to control whether updates to the
-Private Service Connect consumer allow and reject lists apply to existing
-connections as well as new ones. For more information, see ServiceAttachment fields . [Doc](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/internal-load-balancing-across-vpc-net#fields)
+- **[Issue]**: In GKE 1.37 clusters, multi-packet TCP traffic forwarded off Container-Optimized
+OS nodes running versions 1.37.1-gke.3011000 through 1.37.3-gke.1214000 on
+third-generation or newer gVNIC machine families might be silently dropped due
+to corrupted checksums. Workloads are exposed only when all of the following conditions apply: Node version and OS: Container-Optimized OS nodes running GKE version
+1.37.1-gke.3011000 through 1.37.3-gke.1214000. Machine family: Third-generation or newer non-bare-metal gVNIC machine
+families that support hardware Generic Receive Offload, including C3, C3D, C4,
+C4A, C4D, N4, N4A, N4D, M4, H3, H4D, A3, A4, A4X, G4, Z3, and IO-offloaded TPU
+node pools (such as TPU v5p, v6e, and 7x). Older machine families are not
+affected. Traffic path: Multi-packet TCP traffic arrives on a node's primary network
+interface ( eth0 ) and is forwarded by that node to a Pod on another node.
+This includes passthrough LoadBalancer Services and NodePort Services with externalTrafficPolicy: Cluster , legacy Instance Group Ingress, and custom
+node-level forwarding. Traffic delivered to a Pod on the same node is not
+affected. If you observe traffic stalls and meet all of these conditions, you might be
+affected. On Standard nodes, you can confirm exposure by checking that ethtool
+-i eth0 reports driver: gve and ethtool -k eth0 reports rx-gro-hw: on . To resolve or mitigate the issue: Upgrade to a fixed version: Manually
+upgrade your control
+plane (if needed) and affected node pools to version 1.37.3-gke.1303000 or
+later. Disable hardware GRO on affected Standard nodes: Run ethtool -K eth0
+rx-gro-hw off on affected nodes. To apply this automatically to existing and
+newly created nodes, deploy a
+DaemonSet targeting affected nodes with hostNetwork: true and the NET_ADMIN capability. Remove the DaemonSet after upgrading to a fixed version. Automatic upgrades to affected versions have been disabled. For new cluster
+creations in the Rapid channel, manually specify version 1.37.3-gke.1303000 or
+later. [Doc](https://docs.cloud.google.com/kubernetes-engine/docs/how-to/upgrading-a-cluster) [Doc](https://docs.cloud.google.com/kubernetes-engine/docs/tutorials/automatically-bootstrapping-gke-nodes-with-daemonsets)
+- **[Issue]**: On high-vCPU nodes, such as 180+ vCPU TPU or GPU machine types like ct6e-standard-4t , tpu7x-standard-4t , and a3-ultragpu-8g , certain Go-based
+containers in the gcsfusecsi-node and pdcsi-node DaemonSets don't cap GOMAXPROCS . Because the Go runtime scales its baseline memory with the host
+vCPU count, especially when transparent hugepages (THP) are set to always ,
+these containers can exceed their memory limits and restart repeatedly with the OOMKilled status: Cloud Storage FUSE CSI driver ( gcs-fuse-csi-driver and csi-driver-registrar ): while these containers restart, new Pods that mount
+Cloud Storage FUSE volumes might fail to start with FailedMount ( connection
+refused or EOF ) errors. Already-mounted volumes aren't affected. Compute Engine Persistent Disk CSI driver ( pdcsi-metrics-collector ): volume operations aren't affected, but node-level disk metrics collection
+might be interrupted while the container restarts. To fix the issue, upgrade your cluster control plane to a fixed version: 1.37: 1.37.2-gke.1325000 or later (fixes both drivers) 1.36: 1.36.6-gke.1258000 or later (Cloud Storage FUSE CSI driver) and
+1.36.6-gke.1558000 or later (Persistent Disk CSI driver) If you can't upgrade immediately on a Standard cluster, you can apply temporary
+Pod-level workarounds: resize container memory limits in place using the pods/resize subresource in GKE version 1.33 or later, or inject GOMAXPROCS=2 with a MutatingAdmissionPolicy in GKE version 1.36 or later. On Autopilot
+clusters, upgrade the control plane, or contact Cloud Customer Care . For more information, see GKE known issues . [Doc](https://docs.cloud.google.com/kubernetes-engine/docs/getting-support) [Doc](https://docs.cloud.google.com/kubernetes-engine/docs/troubleshooting/known-issues#csi-node-oomkilled-high-vcpu)
 
-### Google SecOps
-- **[Feature]**: Search Queries widget in Investigation Management This feature is in public preview. In the enhanced Cases experience in
- Google SecOps, you can add the Search Queries widget to New Default Case View under Settings > Investigation > Views and
- configure it with custom or saved YARA-L 2.0 and SQL queries. From a case, you
- can open these queries in SIEM Search , scoped to a configurable time window
- around a selected alert or detection. For more information, see Search Queries widget . This feature is rolling out in waves starting Monday, December 14 through
-Thursday, December 17, 2026. [Doc](https://docs.cloud.google.com/chronicle/docs/secops/investigate/investigation-management/investigation-management-overview#search-queries-widget)
-- **[Feature]**: Delete unused ontology records You can now delete unused ontology records from the Ontology Status page in
-the platform or using the ontologyRecords.batchDelete Chronicle API
-endpoint. Deleting records permanently removes their associated mapping rules
-and visual family assignments. For more information, see Ontology overview . This feature rolls out to all regions on Monday, December 14, 2026. [Doc](https://docs.cloud.google.com/chronicle/docs/soar/admin-tasks/ontology/ontology-overview)
-
-### Identity and Access Management
-- **[Feature]**: When you use extended session length for Workforce Identity Federation, you can
-define the attribute sync interval to configure how often user attributes are
-synced from your OIDC workforce identity provider. For more information, see Configure the attribute sync interval . [Doc](https://docs.cloud.google.com/access-context-manager/docs/extended-session-length-for-workforce-identity-federation#configure-attribute-sync-interval)
-
-### Security Command Center
-- **[Feature]**: When you activate Security Command Center Premium at the organization level,
-Sensitive Data Protection automatically enables sensitive data discovery
-across supported resources by creating Security Command Center-managed discovery scan
-configurations. You can convert and edit these configurations to customize
-inspection templates, schedules, filters, or post-scan actions. For more
-information, see Enable sensitive data
-discovery . [Doc](https://docs.cloud.google.com/security-command-center/docs/activate-sensitive-data-discovery)
-
-### Sensitive Data Protection
-- **[Feature]**: When you activate Security Command Center Premium at the organization level,
-Sensitive Data Protection automatically enables sensitive data discovery
-across supported resources by creating Security Command Center-managed discovery scan
-configurations. You can convert and edit these configurations to customize
-inspection templates, schedules, filters, or post-scan actions. For more
-information, see Enable sensitive data
-discovery . [Doc](https://docs.cloud.google.com/security-command-center/docs/activate-sensitive-data-discovery)
+### Network Intelligence Center
+- **[Feature]**: Connectivity Tests supports Cloud Run worker pools as both
+source and destination endpoints. For more information, see Test from a Cloud Run service or worker pool to a destination and Test to a Cloud Run worker pool . [Doc](https://docs.cloud.google.com/network-intelligence-center/docs/connectivity-tests/how-to/running-connectivity-tests#testing-cr) [Doc](https://docs.cloud.google.com/network-intelligence-center/docs/connectivity-tests/how-to/running-connectivity-tests#test-to-worker-pool)
 
 ### Spanner
-- **[Feature]**: The Spanner hotspots insights dashboard provides a latency impact correlation
-score. This score indicates whether a split is likely saturating server
-resources and affecting latency, helping you prioritize unsplittable hot splits
-during troubleshooting. For more information, see Split statistics and Find hotspots in your database . [Doc](https://docs.cloud.google.com/spanner/docs/introspection/hot-split-statistics) [Doc](https://docs.cloud.google.com/spanner/docs/find-hotspots-in-database)
-
-### Virtual Private Cloud
-- **[Feature]**: General Availability : VPC Flow Logs adds the encryption_details field
-to report the encryption state of traffic flows. For more information, see EncryptionDetails field format . [Doc](https://docs.cloud.google.com/vpc/docs/about-flow-logs-records#encryption-details)
+- **[Feature]**: Spanner Graph algorithms are
+generally available
+( GA ). You can invoke
+built-in graph algorithms in Spanner Graph queries for use cases such as fraud
+detection, entity resolution, and recommendations. You can save algorithm output
+to Cloud Storage or Spanner. [Doc](https://docs.cloud.google.com/spanner/docs/graph/graph-algorithms-overview) [Doc](https://cloud.google.com/products#product-launch-stages)
